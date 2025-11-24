@@ -1,0 +1,12 @@
+.gat2{
+    border-style: groove;
+    border-color: darkgray;
+    border-width: 5px;
+    width: 6%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+}
+.pop{
+    color: brown;
+}

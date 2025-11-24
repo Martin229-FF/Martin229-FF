@@ -1,0 +1,102 @@
+body{
+    background-image: url(image\ 1.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    animation: ani2 7s ease-in-out ;
+} 
+@keyframes ani2 {
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.section0{
+    display: flex;
+    justify-content: space-between;
+}
+.site{
+     text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+   
+    
+}
+.section{
+    text-align: center;
+    letter-spacing: 2px;
+    word-spacing: 2%;
+    font-family: sans-serif;
+    color: #fdfffd;
+
+   
+}
+
+.Logo{
+    border-style: groove;
+    border-color: blue;
+    border-width: 5px;
+    text-align: center;
+    padding: 2%;
+    background-color: brown;
+    color: blue;
+    font-size: xx-large;
+
+}
+.section{
+    text-align: center;
+    letter-spacing: 2px;
+    word-spacing: 2%;
+    font-family: sans-serif;
+    color: #fdfffd;
+
+}
+.section1{
+    border: 7px groove red;
+    width: 30%;
+    text-indent: 4%;
+    margin-left: 60%;
+    margin-top: 15%;
+    border-radius: 50px;
+    font-size: 16px;
+    color: azure;
+    animation: ANI1 10s infinite;
+}
+
+@keyframes ANI1 {
+    from{
+      opacity: 0;
+      transform: translateX(-200px);
+    }
+    to{
+     opacity: 1;
+    }
+}
+
+h1{
+    text-indent: 35%;
+    text-shadow: 2px 3px 4px;
+
+}
+.section2{
+    text-align: center;
+    color: aliceblue;
+    font-size: 26px;
+      font-family: sans-serif;
+  
+}
+.section{
+    text-align: center;
+    letter-spacing: 2px;
+    word-spacing: 2%;
+    font-family: sans-serif;
+    color: #fdfffd;
+
+}
+a{
+    text-decoration: none;
+
+    
+}

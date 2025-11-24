@@ -1,0 +1,18 @@
+body{
+    background-color: red;
+}
+.beaute{
+
+    width: 90px;
+     border-width: 5px;
+     border-style: groove; 
+     text-decoration: underline;
+     background-color: blue;
+     color: aliceblue;
+    margin: auto;
+      margin-top: 150px;
+      margin-right: 100px;
+}
+label{
+    text-align: left;
+}
